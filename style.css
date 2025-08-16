@@ -1,0 +1,457 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+/* ======== Basics ======== */
+body {
+  font-family:'Inter', 'Segoe UI', Tahoma, Verdana, sans-serif;
+  background-color: #ffffff; /* anti-flash white */
+  color: #000000;
+  direction: ltr;
+  text-align: left;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* ======== Header ======== */
+header {
+  position: sticky;
+  top: 0;
+  background-color: #000000;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: bold;
+  color: #F1F1F1;
+}
+
+h1 {
+  font-family:'Inter';
+  font: 2em;
+  font-weight: bold;
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+.navbar nav {
+  margin-right: 40px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar img {
+  margin-left: 40px;
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.navbar-right a{
+  margin-right: 40px;
+}
+
+.navbar-left a{
+  margin-right: 20px;
+  margin-left: 20px;
+}
+
+.navbar-left a,
+.navbar-right a {
+  color: #F1F1F1;
+  text-decoration: none;
+  font-family:'Inter';
+  font-weight: bold;
+}
+
+.navbar-left nav a:hover,
+#nav-lang:hover {
+  text-decoration: underline;
+}
+
+/* ======== Login Button ======== */
+#login-logout-button {
+  font-family:'Inter';
+  background-color: #FCD150;
+  color: #000;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+  padding: 8px 12px;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#login-logout-button:hover {
+  background-color: #6A0DAD;
+  color: white;
+}
+
+/* ======== Footer ======== */
+footer {
+  width: 98.7%;
+  background-color: #070707;
+  text-align: center;
+  padding: 24px 10px;
+  font-size: 14px;
+  color: #f4f4f4;
+  margin-top: 20px;
+}
+
+/* ======== Home Page ======== */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  margin-left: 130px;
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.ride-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+  gap: 60px;
+  background-color: #fffdfd;
+}
+
+.ride-text {
+  flex: 1;
+  min-width: 280px;
+  max-width: 520px;
+}
+
+.hero-heading {
+  font-family:'Inter';
+  font-size: 3em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.ride-text input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 12px;
+  background-color: #f4f4f4;
+  border: 1px solid #ffffff;
+  border-radius: 10px;
+  color: #333;
+  transition: background-color 0.2s ease;
+}
+
+.ride-text input::placeholder {
+  color: #888787;
+}
+
+.ride-text input:hover {
+  background-color: #ededed;
+}
+
+.ride-text button {
+  font-family:'Inter';
+  background-color: #FCD150;
+  color: #000;
+  padding: 10px 20px;
+  margin-top: 20px;
+  margin-left:3px ;
+  border: none;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.ride-text button:hover {
+  background-color: #6A0DAD;
+  color: white;
+}
+
+.ride-image {
+  flex: 1;
+  text-align: center;
+  min-width: 300px;
+  max-width: 600px;
+}
+
+.ride-image img {
+  width: 110%;
+  max-width: 550px;
+  margin-left: 40px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ======== Login Choice ======== */
+#login-img{
+ width: 80%;
+ margin-left: 180px;
+}
+
+#loginSuper{
+  font-family:'Inter';
+  font: 2em ;
+  font-weight: bold;
+  padding-left: 100px;
+}
+
+.login-choice {
+  padding-left: 140px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 35px;
+  margin: 20px 0;
+}
+
+.login-card {
+  font-family:'Inter';
+  background: #f4f4f4;
+  border-radius: 14px;
+  padding: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  border: 2px solid transparent;
+}
+
+.login-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+}
+
+.login-card .icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #FCD150;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.login-card .label {
+  font-weight: 700;
+  color: #222;
+  flex: 1;
+}
+
+.login-card .arrow {
+  color: #222;
+  font-size: 20px;
+  transition: color 0.2s ease;
+}
+
+.login-card:hover .arrow {
+  color: #FCD150;
+}
+/* ======== Login_Form ======== */
+.form-box {
+  font-family:'Inter';
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  max-width: 520px;
+  margin: 10px auto;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 10px;
+  font-weight: 600;
+}
+
+.form-box input,
+.form-box select {
+  width: 96%;
+  padding: 10px;
+  margin-top: 6px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+/* ======== Drivers ======== */
+.driver-item {
+  font-family:'Inter';
+  background: #f4f4f4;
+  padding: 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.driver-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.driver-left .avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 10px;
+  background: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.driver-info {
+  font-weight: 700;
+  color: #222;
+}
+
+.driver-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ======== Stars ======== */
+.stars {
+  display: inline-flex;
+  gap: 6px;
+  cursor: pointer;
+  font-size: 20px;
+  color: #bbb;
+}
+
+.stars .star.active {
+  color: #FFD24D;
+}
+
+.small-muted {
+  color: #666;
+  font-size: 13px;
+}
+
+/* ======== Utility ======== */
+.center {
+  text-align: center;
+}
+
+#do-login {
+  background-color: #FCD150;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#do-login:hover {
+  background-color: #6A0DAD;
+  color: white;
+}
+
+#cancel {
+  background-color: #bfbfbf;
+  color: #494949;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#cancel:hover {
+  background-color: rgb(151, 151, 151);
+  color: rgb(24, 24, 24)
+}
+
+/* ======== driver selecting botton ========*/
+.btn-wejha {
+  font-family:'Inter';
+  background-color: #FCD150;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-wejha:hover {
+  background-color: #6A0DAD;
+  color: white;
+}
+
+/*======== Driver-buttons =======*/
+#startShift, #viewRide{
+  font-family:'Inter';
+  background-color: #FCD150;
+  color: #000;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#startShift:hover, #viewRide:hover{
+   background-color: #6A0DAD;
+  color: white;
+}
+/*======== Tablet =======*/
+
+/*=====Mobiel=====*/
+@media (max-width: 991px) {
+  .navbar img {
+    margin-left: 15px;
+  }
+  .container {
+  margin-left: 13px;
+  }
+  .ride-image {
+    display: none !important;
+  }
+  .ride-section {
+    padding: 20px 0px;
+  }
+  .ride-text h1 {
+    font-size: 20px;
+    text-align: center;
+  }
+  .ride-text input {
+  width: 93%;
+  }
+  footer{
+    width:96% ;
+  }
+}

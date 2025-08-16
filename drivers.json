@@ -1,0 +1,8 @@
+[
+  { "name": "Khaled", "car": "Porsche Panamera", "arrival": "5 minutes" },
+  { "name": "Sami", "car": "Aston Martin DB12", "arrival": "7 minutes" },
+  { "name": "karam", "car": "Tesla Model S Plaid", "arrival": "10 minutes" },
+  { "name": "Mahmoud", "car": "Mercedes-Maybach", "arrival": "4 minutes" },
+  { "name": "Sara", "car": "Tesla Model S Plaid", "arrival": "8 minutes" },
+  { "name": "Faris", "car": "BMW", "arrival": "2 minutes" }
+]
